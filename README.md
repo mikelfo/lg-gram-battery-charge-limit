@@ -49,11 +49,9 @@ sudo systemctl restart battery-charge-limit.service
 ```
 
 ## Uninstall
-To disable this service:
-
+ 
 ```bash
-sudo systemctl disable --now battery-charge-limit.service
-sudo rm /etc/systemd/system/battery-charge-limit.service
-sudo systemctl daemon-reload
+./uninstall.sh
 ```
-To remove completely form your system, first disable, then delete this repo from your laptop.
+ 
+The battery charge limit will reset to 100% on next reboot.

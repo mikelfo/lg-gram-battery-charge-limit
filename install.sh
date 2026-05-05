@@ -4,6 +4,8 @@
 
 set -e
 
+cd "$(dirname "$0")"
+
 SERVICE=battery-charge-limit.service
 TARGET=/etc/systemd/system/$SERVICE
 
