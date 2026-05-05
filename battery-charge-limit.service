@@ -1,0 +1,11 @@
+[Unit]
+Description=Set battery charge limit to 80% for LG Gram laptop
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c 'echo 80 > /sys/devices/platform/lg-laptop/battery_care_limit'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
